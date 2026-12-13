@@ -1,0 +1,30 @@
+{
+  "name": "mystyle",
+  "version": "1.0.0",
+  "description": "미림마이스터고등학교 1-4 협업 프로젝트입니다",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "next dev"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ppimppi/MyStyle.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Ppimppi/MyStyle/issues"
+  },
+  "homepage": "https://github.com/Ppimppi/MyStyle#readme",
+  "dependencies": {
+    "@google/genai": "^3.9.0",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
